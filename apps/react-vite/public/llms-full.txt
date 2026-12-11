@@ -43,3 +43,4 @@ Start with AGENTS.md and template.manifest.json. Never place credentials in publ
 - /project/forma: Forma
 - /project/other: Other
 - /project/mono: Mono
+- /components: Component reference

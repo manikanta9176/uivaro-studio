@@ -157,6 +157,11 @@
       "path": "/project/mono",
       "title": "Mono",
       "group": "business"
+    },
+    {
+      "path": "/components",
+      "title": "Component reference",
+      "group": "public"
     }
   ]
 }
