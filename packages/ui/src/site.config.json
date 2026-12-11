@@ -1,0 +1,16 @@
+{
+  "id": "studio",
+  "name": "Studio",
+  "tagline": "Thoughtful work. Distinctive worlds",
+  "description": "Studio is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.",
+  "url": "https://uivaro-studio.vercel.app",
+  "repository": "https://github.com/manikanta9176/uivaro-studio",
+  "supportUrl": "https://github.com/manikanta9176/uivaro-studio/issues",
+  "operator": "Uivaro",
+  "demoOnly": true,
+  "backend": "adapter",
+  "theme": {
+    "background": "#eceeff",
+    "accent": "#4941b7"
+  }
+}
