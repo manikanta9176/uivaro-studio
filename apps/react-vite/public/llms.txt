@@ -1,6 +1,6 @@
 # Studio
 
-> Studio is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.
+> An expressive studio portfolio with scroll-linked projects, case studies, services and an enquiry form.
 
 Mode: public demo; no real account or infrastructure operations
 
